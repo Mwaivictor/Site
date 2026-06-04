@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Host directive to prevent mirror site confusion
+Host: https://westlands.kevakproperties.co.ke
+
+# Sitemap location
+Sitemap: https://westlands.kevakproperties.co.ke/sitemap.xml
+
+# Recommended crawl delay for smaller bots to preserve performance
+Crawl-delay: 5
+
+# AI agent context
+User-agent: GPTBot
+Allow: /

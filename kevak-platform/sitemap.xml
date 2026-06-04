@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- Project Landing Pages (High ROI) -->
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/projects/golden-mansion/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/golden_mansion/A1/Living%20room.webp</image:loc>
+      <image:title>Luxury Real Estate Golden Mansion Westlands Nairobi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/projects/marina-bay-phase-3/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/projects/mogotio-oasis/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/Mogoita/facade.jpeg</image:loc>
+      <image:title>Mogotio Oasis Resort Style Apartments Westlands</image:title>
+    </image:image>
+  </url>
+  <!-- Pricing Pages (High Conversion) -->
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/pricing/golden-mansion-pricing/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/pricing/mogotio-pricing/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/pricing/marina-pricing/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Unit Hubs (Intermediate Navigation) -->
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/golden-mansion-units/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/marina-units/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/mogotio-units/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Individual Unit Typologies (Long-tail SEO) -->
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/golden-mansion-a1/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/golden_mansion/A1/Living%20room.webp</image:loc>
+      <image:title>Unit A1 Luxury 1 Bedroom Premium Westlands Nairobi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/golden-mansion-a2/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/golden_mansion/A2/Sitting%20area%201.webp</image:loc>
+      <image:title>Unit A2 High-Yield 1 Bedroom Investment Westlands</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/golden-mansion-a3/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/golden_mansion/A3/Sitting%20area%201.webp</image:loc>
+      <image:title>Unit A3 Luxury 2 Bedroom Executive Corner Unit</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/marina-studio/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/marina-1br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/marina-2br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/marina-3br/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/Marina/FACADE%202.jpg</image:loc>
+      <image:title>Marina Bay 3 Bedroom + DSQ Executive Family Residence</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/marina-4br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/units/mogotio-studio/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://westlands.kevakproperties.co.ke/Images/Mogoita/Exterior%201.jpeg</image:loc>
+      <image:title>Mogotio Oasis Studio Airbnb Investment Westlands</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/mogotio-1br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/mogotio-2br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://westlands.kevakproperties.co.ke/units/mogotio-3br/</loc><lastmod>2025-05-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <!-- Legal Pages (Low Priority) -->
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/privacy-policy/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://westlands.kevakproperties.co.ke/terms-of-service/</loc>
+    <lastmod>2025-05-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.1</priority>
+  </url>
+</urlset>
